@@ -1,0 +1,1 @@
+// see previous seed script in root. Copy contents or run with firebase-admin for production.
